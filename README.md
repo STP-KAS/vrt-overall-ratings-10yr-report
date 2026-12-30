@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # VRT overall TV ratings: a 10-year report (2016–2026)
 
 How did VRT, the Flemish public broadcaster, do on television over the last ten years? This report leads with **absolute numbers**: how many viewers VRT's programmes draw, how many people VRT reaches each day, and how many people use VRT NU / VRT MAX. Market share per channel and per broadcaster group follows as a secondary view. It sits next to the
@@ -380,3 +384,12 @@ python3 -m venv .venv && .venv/bin/pip install pandas matplotlib
 * Raw CIM page downloads and the PDF reports are **not** included, because CIM's public results carry no explicit open licence and must be cited correctly. Only derived tables are published, and every row carries its source URL.
 * Viewing data © CIM. Report figures © VRT, VRM and the cited media. When reusing a figure, cite the original source given in the CSV (for CIM: "CIM TV – Noord, 4+"). The code and the README text may be reused freely with attribution to this repository.
 * Companion report: [VRT NWS Journaal 10-year report](https://github.com/STP-KAS/vrt-nws-journaal-10yr-report).
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
